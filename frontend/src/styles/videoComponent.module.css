@@ -1,0 +1,152 @@
+.lobbyPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: linear-gradient(180deg, #081b3f 0%, #112d60 100%);
+}
+
+.lobbyCard {
+    width: min(540px, 100%);
+    background: rgba(10, 16, 40, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+    padding: 32px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+    color: white;
+}
+
+.lobbyHeader h2 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.lobbySubtext {
+    margin-top: 0.75rem;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.7;
+}
+
+.lobbyForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.8rem;
+}
+
+.joinButton {
+    width: 100%;
+    padding: 0.9rem 1.4rem;
+    text-transform: none;
+}
+
+.lobbyPreview {
+    margin-top: 1.8rem;
+    border-radius: 18px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.04);
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.lobbyPreview p {
+    margin: 0 0 0.75rem;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.lobbyPreview video {
+    width: 100%;
+    min-height: 220px;
+    border-radius: 14px;
+    background: #020617;
+}
+
+.meetVideoContainer {
+    position: relative;
+    height: 100vh;
+    background: rgb(1, 4, 48);
+}
+
+.meetUserVideo {
+    position: absolute;
+    bottom: 10vh;
+    height: 20vh;
+    width: auto;
+    left: 0;
+    border-radius: 20px; 
+}
+
+.buttonContainers {
+    position: absolute;
+    width: 100vw;
+    bottom: 0;
+    text-align: center;
+}
+
+.buttonContainers svg {
+    font-size: 3rem;
+}
+
+.conferenceView { 
+
+    display: flex;
+    
+    padding: 10px;
+    gap: 10px;
+}
+
+.conferenceView  video {
+    width: 40vw;
+    height: 20vh;
+    min-width: 30vw;
+    border-radius: 10px;
+}
+
+.chatRoom {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    height: calc(100vh - 40px);
+    background: white;
+    border-radius: 10px;
+    width: 320px;
+    padding: 24px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+}
+
+.chatContainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.chatRoom h1 {
+    margin: 0;
+    margin-bottom: 1rem;
+    font-size: 1.45rem;
+}
+
+.chattingDisplay {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.chattingArea {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    margin-top: 1rem;
+    position: relative;
+}
+
+.chatInput {
+    flex: 1;
+}
+
+.sendButton {
+    white-space: nowrap;
+    min-width: 90px;
+}

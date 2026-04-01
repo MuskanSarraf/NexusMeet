@@ -1,0 +1,186 @@
+.landingPageContainer {
+  width: 100vw;
+  height: 100vh;
+  background: url("../public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.homePage {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f1f3d 0%, #172b4f 100%);
+  color: #f5f7ff;
+  padding: 24px 32px;
+}
+
+.landingPageContainer nav {
+  padding-inline: 1.2rem;
+  padding-block: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.landingPageContainer nav h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.landingPageContainer nav .navlist {
+  display: flex;
+  gap: 1.6rem;
+  cursor: pointer;
+
+}
+
+.landingMainContainer {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 3rem;
+  height: 80vh;
+  align-items: center;
+}
+
+.landingMainContainer>div:nth-child(1) {
+  font-size: 2.2rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] {
+  background: #D97500;
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 20px;
+  margin-top: 1.9rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.7rem;
+}
+
+.landingMainContainer>div:nth-child(2) img {
+  height: 70vh;
+  width: auto;
+}
+
+.navBar {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.navBar h2 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: 0.04em;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navText {
+  margin: 0;
+  color: #d1d9f2;
+  font-weight: 600;
+}
+
+.logoutButton {
+  text-transform: none;
+  background: #ff8c42;
+  color: white;
+}
+
+.logoutButton:hover {
+  background: #ff9c56;
+}
+
+.meetContainer {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+
+
+.leftPanel,
+.rightPanel {
+  flex: 1 1 420px;
+}
+
+.heroSection {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(2rem, 3.5vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.heroDescription {
+  margin: 1.4rem 0 0;
+  color: #c8d0f7;
+  line-height: 1.75;
+  max-width: 34rem;
+}
+
+.ctaCard {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.meetingInput {
+  min-width: 260px;
+  flex: 1;
+}
+
+.heroImage img {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 900px) {
+  .meetContainer {
+    gap: 1.5rem;
+  }
+  .heroSection {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .navBar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .meetContainer {
+    margin-top: 1.5rem;
+  }
+  .ctaCard {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
