@@ -56,5 +56,3 @@ npm start
 \`\`\`
 *The React app will launch in your browser at http://localhost:3000.*
 
----
-*Designed and developed by [Muskan Sarraf](https://github.com/MuskanSarraf)*
